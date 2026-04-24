@@ -1,6 +1,6 @@
 # 👋 Hola, soy Juan José Duque
 
-Desarrollador Full Stack con más de 3 años de experiencia construyendo soluciones reales, escalables y bien pensadas. Me enfoco en crear productos funcionales que no solo “corran”, sino que tengan sentido en negocio y en experiencia de usuario.
+Desarrollador Full Stack con más de 4 años de experiencia construyendo soluciones reales, escalables y bien pensadas. Me enfoco en crear productos funcionales que no solo “corran”, sino que tengan sentido en negocio y en experiencia de usuario.
 
 ---
 
@@ -86,8 +86,8 @@ Actualmente estoy enfocado en:
 
 Si quieres colaborar, tienes una idea o simplemente quieres hablar de tecnología:
 
-* 💼 LinkedIn: *(agrega aquí tu link)*
-* 📧 Email: *(agrega aquí tu correo)*
+* 💼 LinkedIn: [https://www.linkedin.com/in/jduques/](LinkedIn)
+* 📧 Email: jduqueserna@gmail.com
 
 ---
 
