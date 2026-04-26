@@ -1,100 +1,80 @@
-# 👋 Hola, soy Juan José Duque
+# Juan José Duque — Full Stack Engineer
 
-Desarrollador Full Stack con más de 4 años de experiencia construyendo soluciones reales, escalables y bien pensadas. Me enfoco en crear productos funcionales que no solo “corran”, sino que tengan sentido en negocio y en experiencia de usuario.
-
----
-
-## 🚀 Sobre mí
-
-Trabajo principalmente con **TypeScript, Vue 3, Python y PostgreSQL**, desarrollando desde interfaces dinámicas hasta microservicios y arquitecturas backend robustas.
-
-Me gusta entender el problema antes de escribir código. Prefiero soluciones simples, mantenibles y bien estructuradas antes que complejidad innecesaria.
-
-Además, tengo experiencia trabajando en:
-
-* Sistemas con lógica compleja de negocio (como programación de informes y automatizaciones)
-* Interfaces avanzadas con grids, formularios dinámamente configurables y UX cuidada
-* Integración de APIs y arquitecturas orientadas a eventos
-* Optimización de consultas y estructuras en bases de datos
+Python · Vue 3 · TypeScript · PostgreSQL · Microservices
 
 ---
 
-## 🧠 Stack principal
+Most backend systems don't fail because of bad engineers.
+They fail because nobody questioned the architecture before it hit scale.
 
-**Frontend**
+I specialize in finding those breaking points — and fixing them before they cost you.
 
-* Vue 3 (Composition API)
-* TypeScript
-* CSS / UI personalizada
-* Componentes reutilizables y arquitectura modular
-
-**Backend**
-
-* Python
-* Node.js
-* Microservicios
-* APIs REST
-
-**Base de datos**
-
-* PostgreSQL
-* Diseño de esquemas eficientes
-* Optimización de queries
-
-**Otros**
-
-* Arquitecturas event-driven
-* Integración con herramientas de IA
-* Manejo de estado y lógica compleja en frontend
+Over 4 years building production systems at Unitti, I've:
+- Cut system latency by 20–40% through query optimization and caching strategies
+- Replaced blocking report generation with async worker pipelines — minutes to seconds
+- Built a reusable Google Maps component library adopted across multiple products
 
 ---
 
-## 🛠️ En qué soy fuerte
+## Stack
 
-* Traducir problemas de negocio a soluciones técnicas claras
-* Diseñar componentes reutilizables y escalables
-* Mantener código limpio y entendible
-* Detectar cuellos de botella y optimizar rendimiento
-* Pensar en producto, no solo en código
-
----
-
-## 📂 Proyectos destacados
-
-Aquí encontrarás una selección de proyectos donde he trabajado en:
-
-* Sistemas de programación de reportes automatizados
-* Interfaces complejas con interacción dinámica
-* Aplicaciones full stack con lógica avanzada
-* Integraciones con APIs externas
-
-*(Revisa los repositorios para más detalles técnicos)*
+**Backend** — Python, Node.js, REST APIs, Microservices, Async processing  
+**Frontend** — Vue 3 (Composition API), React, TypeScript, Vite  
+**Databases** — PostgreSQL, SQL Server, MongoDB  
+**Testing** — Jest, Pytest, TDD, Integration Testing  
+**Tools** — Git, Docker, Linux, CI/CD, AWS, Agile/Scrum  
 
 ---
 
-## 🎯 En qué estoy trabajando ahora
+## What I'm good at
 
-Actualmente estoy enfocado en:
+Translating business problems into clean technical solutions.
+Not writing code — solving the right problem with the least complexity needed.
 
-* Mejorar mi nivel de inglés para oportunidades internacionales
-* Profundizar en arquitecturas escalables y sistemas distribuidos
-* Crear proyectos con impacto real (no solo demos)
-
----
-
-## 🤝 Conectemos
-
-Si quieres colaborar, tienes una idea o simplemente quieres hablar de tecnología:
-
-* 💼 LinkedIn: [https://www.linkedin.com/in/jduques/](LinkedIn)
-* 📧 Email: jduqueserna@gmail.com
+Specifically:
+- Designing scalable backend systems and microservice architectures
+- Identifying bottlenecks and optimizing database performance
+- Building reusable, maintainable components that the next developer can understand
+- Thinking in product outcomes, not just tickets
 
 ---
 
-## ⚡ Filosofía
+## Projects
 
-> “Menos código, mejor pensado, gana siempre.”
+### Async Report Processing System
+`Python · PostgreSQL · Background workers`
+
+Architected a worker-based async pipeline that decoupled report generation from user requests.
+Reduced generation time from minutes to seconds. Implemented retry logic, error handling,
+and job status tracking for production reliability.
+
+→ [Repository](#)
 
 ---
 
-Gracias por pasar por aquí.
+### Reusable Google Maps Integration Architecture
+`JavaScript · Microservices · AWS · REST APIs`
+
+Built a JavaScript library wrapping the Google Maps API, exposing a standardized interface
+consumed by multiple frontend products via versioned microservice endpoints.
+Eliminated per-product re-implementation and reduced integration effort across teams.
+
+→ [Repository](#)
+
+---
+
+## Currently
+
+Building projects with real production constraints — not demos.
+Open to remote full stack roles at startups and scaleups building something worth scaling.
+
+---
+
+## Contact
+
+LinkedIn: [linkedin.com/in/jduques](https://www.linkedin.com/in/jduques/)  
+Email: jduqueserna@gmail.com
+
+---
+
+> "Less code, better thought, wins every time."
