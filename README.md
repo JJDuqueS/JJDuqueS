@@ -10,7 +10,7 @@ They fail because nobody questioned the architecture before it hit scale.
 I specialize in finding those breaking points — and fixing them before they cost you.
 
 Over 4 years building production systems at Unitti, I've:
-- Cut system latency by 20–40% through query optimization and caching strategies
+- Cut system latency through query optimization and caching strategies
 - Replaced blocking report generation with async worker pipelines — minutes to seconds
 - Built a reusable Google Maps component library adopted across multiple products
 
